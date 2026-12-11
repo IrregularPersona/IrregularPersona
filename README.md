@@ -1,5 +1,3 @@
-# Ahmad Syafiq Hartono
-
 Software developer. I like systems programming, web development and software architecture.
 
 **Languages:** C, C++, Java, Python, Rust, Go, D, JavaScript, TypeScript
